@@ -40,7 +40,7 @@ Simple-Tasks is a console-based task management application designed for Windows
 
 ### 1.3 System Requirements
 - Windows Operating System
-- C++ Compiler (compatible with C++11)
+- C++ Compiler (compatible with C++17)
 
 ## 2. Installation
 
