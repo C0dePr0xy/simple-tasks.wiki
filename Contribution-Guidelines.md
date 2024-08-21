@@ -49,7 +49,7 @@ If you encounter any issues or have suggestions for improvement, please [create 
 
 ## License
 
-By contributing to Simple-Tasks, you agree that your contributions will be licensed under the project's [License: N/A]. Feel free to check the existing license file for more details.
+By contributing to Simple-Tasks, you agree that your contributions will be licensed under the project's [License: BSL 1.0]. Feel free to check the existing license file for more details.
 
 ## Contact
 
